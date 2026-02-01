@@ -32,12 +32,6 @@ export default function QuestionLayout({
 
       {/* Header */}
       <header className="mb-12">
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-tempo-gray-200 dark:bg-tempo-gray-800 text-tempo-gray-900 dark:text-white text-sm font-medium mb-4">
-          <span className="w-5 h-5 rounded-full bg-tempo-black dark:bg-white text-white dark:text-tempo-black flex items-center justify-center text-xs font-bold">
-            {questionNumber}
-          </span>
-          Question {questionNumber}
-        </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-tempo-gray-900 dark:text-white text-balance">
           {title || `Question ${questionNumber}`}
         </h1>
