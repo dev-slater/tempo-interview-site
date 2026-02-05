@@ -190,3 +190,52 @@
 .markdown-content hr {
   @apply my-8 border-tempo-gray-200 dark:border-tempo-gray-800;
 }
+
+/* Slide content styles */
+.slide-content {
+  @apply text-tempo-gray-700 dark:text-tempo-gray-300;
+}
+
+.slide-content h3 {
+  @apply text-lg font-semibold text-tempo-gray-900 dark:text-white mt-6 mb-3 first:mt-0;
+}
+
+.slide-content p {
+  @apply my-3 leading-relaxed;
+}
+
+.slide-content strong {
+  @apply font-semibold text-tempo-gray-900 dark:text-white;
+}
+
+.slide-content em {
+  @apply italic text-tempo-gray-600 dark:text-tempo-gray-400;
+}
+
+.slide-content ul {
+  @apply my-3 ml-5 list-disc;
+}
+
+.slide-content li {
+  @apply my-1.5 leading-relaxed;
+}
+
+.slide-content table {
+  @apply w-full my-4 text-sm border-collapse;
+}
+
+.slide-content thead {
+  @apply bg-tempo-gray-100 dark:bg-tempo-gray-700;
+}
+
+.slide-content th {
+  @apply px-4 py-2 text-left font-semibold text-tempo-gray-900 dark:text-white border border-tempo-gray-200 dark:border-tempo-gray-600;
+}
+
+.slide-content td {
+  @apply px-4 py-2 border border-tempo-gray-200 dark:border-tempo-gray-600;
+}
+
+.slide-content tbody tr:nth-child(even) {
+  @apply bg-tempo-gray-100/50 dark:bg-tempo-gray-800/50;
+}
