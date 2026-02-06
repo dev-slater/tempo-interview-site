@@ -63,19 +63,19 @@ const steps = [
   },
   {
     num: 8,
-    title: 'Off-ramp to Fiat',
+    title: 'Off-ramp or Spend',
     type: 'value',
     from: 'tempo',
     to: 'localrail',
-    description: 'Redeem/sell stablecoins via Bridge local bank or partner',
+    description: 'Bridge local partner receives stablecoins on Tempo, redeems for local fiat and initiates bank transfer—or beneficiary holds stablecoins and spends directly via linked Visa/Mastercard card',
   },
   {
     num: 9,
-    title: 'Local Payout',
+    title: 'Local Payout (if off-ramping)',
     type: 'value',
     from: 'localrail',
     to: 'beneficiary',
-    description: 'Final delivery via local bank or instant payment rail',
+    description: 'Final fiat delivery via local bank or instant payment rail; skipped if beneficiary holds stablecoins directly',
   },
   {
     num: 10,
