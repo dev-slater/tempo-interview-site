@@ -88,10 +88,10 @@ const slides = [
 - Expand to additional corridors and merchant segments
 
 ### Risk Mitigation Built In
-- Dual-rail approach: Traditional payouts remain available
-- Gradual rollout: Single corridor → multi-corridor
+- Dual-rail approach, where traditional payouts remain available
+- Gradual rollou from single corridor → multi-corridor
 - Clear success metrics at each gate
-- Fallback plan: Can pause/reverse if adoption <40%`,
+- Fallback plan to pause/reverse if adoption does not hit targets`,
   },
 ]
 
