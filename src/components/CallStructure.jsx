@@ -94,39 +94,6 @@ export default function CallStructure() {
           />
         </div>
       </Section>
-
-      {/* Outcomes */}
-      <div className="grid sm:grid-cols-2 gap-6 mt-8">
-        <Section title="Desired Outcomes" compact>
-          <ul className="space-y-2 text-sm">
-            <li className="flex items-start gap-2 text-tempo-gray-700 dark:text-tempo-gray-300">
-              <span className="text-tempo-success mt-0.5">✓</span>
-              Agreement that settlement and liquidity efficiency warrant deeper exploration
-            </li>
-            <li className="flex items-start gap-2 text-tempo-gray-700 dark:text-tempo-gray-300">
-              <span className="text-tempo-success mt-0.5">✓</span>
-              Alignment on one concrete use case (inter-entity funding or single payout corridor)
-            </li>
-          </ul>
-        </Section>
-
-        <Section title="Next Steps" compact>
-          <ul className="space-y-2 text-sm">
-            <li className="flex items-start gap-2 text-tempo-gray-700 dark:text-tempo-gray-300">
-              <span className="text-tempo-gray-400 mt-0.5">→</span>
-              Share corridor-level strawman with volumes, current costs, and target improvements
-            </li>
-            <li className="flex items-start gap-2 text-tempo-gray-700 dark:text-tempo-gray-300">
-              <span className="text-tempo-gray-400 mt-0.5">→</span>
-              Introduce treasury and infrastructure stakeholders
-            </li>
-            <li className="flex items-start gap-2 text-tempo-gray-700 dark:text-tempo-gray-300">
-              <span className="text-tempo-gray-400 mt-0.5">→</span>
-              Define pilot scope, success metrics, and integration model
-            </li>
-          </ul>
-        </Section>
-      </div>
     </div>
   )
 }
