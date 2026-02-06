@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Routes, Route } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import { isAuthenticated } from './config/auth'
 
 import PasswordGate from './components/PasswordGate'
@@ -31,18 +32,26 @@ export default function App() {
 
   // Show password gate if not authenticated
   if (!isAuthed) {
-    return <PasswordGate onAuthenticated={handleAuthenticated} />
+    return (
+      <>
+        <PasswordGate onAuthenticated={handleAuthenticated} />
+        <Analytics />
+      </>
+    )
   }
 
   // Show main app if authenticated
   return (
-    <Layout onLogout={handleLogout}>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/question-1" element={<Question1 />} />
-        <Route path="/question-2" element={<Question2 />} />
-        <Route path="/question-3" element={<Question3 />} />
-      </Routes>
-    </Layout>
+    <>
+      <Layout onLogout={handleLogout}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/question-1" element={<Question1 />} />
+          <Route path="/question-2" element={<Question2 />} />
+          <Route path="/question-3" element={<Question3 />} />
+        </Routes>
+      </Layout>
+      <Analytics />
+    </>
   )
 }
