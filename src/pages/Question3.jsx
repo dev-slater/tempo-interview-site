@@ -40,16 +40,16 @@ Tempo is the first blockchain **designed for payments from inception**, with dir
 - Deterministic settlement for real-world transactions
 
 **2. Built With Real Payment Companies**
-- Design partners: Stripe, Visa, Mastercard, Deutsche Bank, UBS, Revolut, Shopify
+- Design partners include Stripe, Visa, Mastercard, Deutsche Bank, UBS, Revolut, Shopify
 - 80+ infrastructure partners across wallets, orchestration, compliance, interoperability
 - Built from payments expertise, not crypto-native speculation
 
 **3. End-to-End Economic Advantage**
 - When both payer and payee use Tempo, there are fewer bridges, lower fees, faster settlement
-- Benefits accrue to both sides of transaction
 - Partners earn more when volume stays in their ecosystem
+- Compounding value that competitors wont be able to match without similar network density
 
-**Strategic Context to Q1/Q2:** This partner recommendation strategy complements direct enterprise sales to PSPs. When infrastructure partners, for exampple RPC providers like Alchemy, compliance tools like Chainalysis, and stablecoin platforms like Bridge, support and recommend Tempo, they reduce integration friction for PSPs. Simultaneously, consumer-facing partners (wallets, on-ramps) adopting Tempo creates transaction volume and liquidity that validates Tempo's production readiness for enterprise workloads.
+**Strategic Context to Q1/Q2:** This partner recommendation strategy complements direct enterprise sales to PSPs. When infrastructure partners, RPC providers like Alchemy, compliance tools like Chainalysis, and stablecoin platforms like Bridge, support and recommend Tempo, they reduce integration friction for PSPs. Simultaneously, consumer-facing partners (wallets, on-ramps) adopting Tempo creates transaction volume and liquidity that validates Tempo's production readiness for enterprise workloads.
 
 ---
 
