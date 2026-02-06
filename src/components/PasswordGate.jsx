@@ -5,24 +5,22 @@ export default function PasswordGate({ onAuthenticated }) {
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
   const [isLoading, setIsLoading] = useState(false)
-  const [isDark, setIsDark] = useState(true)
-
-  useEffect(() => {
-    // Check system/stored preference for theme
+  const [isDark, setIsDark] = useState(() => {
     if (typeof window !== 'undefined') {
       const stored = localStorage.getItem('theme')
-      if (stored) {
-        setIsDark(stored === 'dark')
-      } else {
-        setIsDark(window.matchMedia('(prefers-color-scheme: dark)').matches)
-      }
+      if (stored) return stored === 'dark'
+      return window.matchMedia('(prefers-color-scheme: dark)').matches
     }
+    return true
+  })
 
-    // Apply theme class to document
+  useEffect(() => {
     if (isDark) {
       document.documentElement.classList.add('dark')
+      localStorage.setItem('theme', 'dark')
     } else {
       document.documentElement.classList.remove('dark')
+      localStorage.setItem('theme', 'light')
     }
   }, [isDark])
 
