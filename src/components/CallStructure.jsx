@@ -117,8 +117,8 @@ function TimelineItem({ time, title, items, subItems }) {
         <ul className="space-y-1">
           {items.map((item, i) => (
             <li key={i} className="text-sm text-tempo-gray-600 dark:text-tempo-gray-400 flex items-start gap-2">
-              <span className="text-tempo-gray-400 mt-1">•</span>
-              {item}
+              <span className="flex-shrink-0 text-tempo-gray-400">•</span>
+              <span>{item}</span>
             </li>
           ))}
         </ul>
@@ -126,8 +126,8 @@ function TimelineItem({ time, title, items, subItems }) {
           <ul className="mt-2 ml-4 space-y-1">
             {subItems.map((item, i) => (
               <li key={i} className="text-sm text-tempo-gray-500 dark:text-tempo-gray-500 italic flex items-start gap-2">
-                <span className="text-tempo-gray-300 mt-1">–</span>
-                {item}
+                <span className="flex-shrink-0 text-tempo-gray-300">–</span>
+                <span>{item}</span>
               </li>
             ))}
           </ul>

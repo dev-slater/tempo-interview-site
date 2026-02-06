@@ -13,7 +13,7 @@ const tabs = [
 
 const partAContent = `## Segment Analysis & Ranking
 
-**Recommendation:** Focus initial GTM efforts on PSPs, expand to neobanks with proven regulatory and operational track record, then scale adoption to emerging platforms and developer tools.
+**Recommendation:** Focus initial GTM efforts on PSPs, expand to neobanks with proven regulatory and operational track record, then scale adoption to emerging platforms and developer tools. 
 
 ## Summary: Segment Ranking
 
@@ -23,9 +23,9 @@ const partAContent = `## Segment Analysis & Ranking
 
 | **Segment** | **Need & Why** | **Size & Accessibility** | **Key Considerations** | **Rank** |
 |-------------|----------------|--------------------------|------------------------|----------|
-| **Payment Service Providers (PSPs)** | **Problem:** High settlement costs, 2-5 day settlement times, FX volatility, liquidity fragmentation across corridors<br/><br/>**Why Stablecoins:** Instant settlement, predictable fees, transparent FX, 24/7 availability. Tempo's gas sponsorship + dedicated lanes eliminate user-facing blockchain friction while maintaining compliance infrastructure PSPs require | **Market Size:** PSP market revenue $87.16B (2025) → $140.91B (2034) at 5.48% CAGR<br/>Cross-border payment flows ~$190T annually with B2B representing 60-73% of volume<br/><br/>**Accessibility:** HIGH - Tempo has existing partnerships (Visa, Mastercard, Klarna, Revolut, Payoneer in ecosystem). Technical sophistication enables fast integration. Single integration = millions of end users<br/><br/>**Sources:** Market Research Future (MRFR) 2025; Cerutti, Firat & Hengge, IMF Working Paper 2025/120; Fortune Business Insights 2025| **Technical:** Must integrate with existing payment stack, require production-grade uptime (99.99%+), need deterministic gas costs<br/><br/>**Regulatory:** High scrutiny, require shared compliance infrastructure, regional complexities<br/><br/>**Commercial:** Require enterprise SLAs, demand cost certainty, long procurement but sticky once deployed | **#1** |
-| **Regional Neobanks & Digital Banks (Emerging Markets)** | **Problem:** Correspondent banking de-risking, FX volatility on local currency pairs, high account costs, limited access to USD liquidity<br/><br/>**Why Stablecoins:** Direct USD access without correspondent relationships, treasury efficiency through on-chain liquidity, instant cross-border settlement for customers| **Market Size:** Asia-Pacific cross-border payments $160B (2024) growing at 9.4% CAGR<br/>Global developing country remittances $685B annually (Africa $96B, LATAM $165B)<br/>Neobanks: Nubank 118M+ customers, Revolut 52M+<br/><br/>**Accessibility:** MEDIUM - Tempo has Nubank, Revolut in ecosystem. Strong need but conservative procurement<br/><br/>**Sources:** Mordor Intelligence 2025; World Bank Migration Brief 2024; Nubank Q1 2025 Report; Revolut 2024 Annual Report | **Technical:** Integration with core banking systems, must meet bank-grade security/audit requirements, need local rail connectivity<br/><br/>**Regulatory:** HIGHEST scrutiny - banks face strictest oversight, require clear regulatory standing in each jurisdiction, need central bank approval in some markets<br/><br/>**Commercial:** Strategic long-term relationships but long sales cycles. High internal governance hurdles | **#2** |
-| **AI & Developer Infrastructure Companies** | **Problem:** Need programmable, API-triggered payments at massive scale for usage-based billing. Current payment rails too expensive for micropayments ($0.001-$10 transactions). Settlement delays create cash flow issues. Manual payment orchestration doesn't scale with API call volumes<br/><br/>**Why Stablecoins:** Programmable money for automated payments triggered by code. Sub-cent transaction capability. Instant settlement enables real-time billing. Smart contract automation reduces payment operations overhead | **Market Size:** AI API market $44B (2025) → $179B (2030) at 32% CAGR<br/>SaaS market $316B (2025). Developer infrastructure growing 16-22% CAGR<br/><br/>**Accessibility:** HIGH - Tempo has Anthropic, OpenAI as design partners (validation of use case)<br/><br/>**Sources:** MarketsandMarkets AI API Market 2025; Fortune Business Insights SaaS Report 2025; Mordor Intelligence Software Development Tools 2025 | **Technical:** Must integrate with existing billing systems, metering infrastructure, and developer APIs. Need sub-second finality for real-time use cases<br/><br/>**Regulatory:** Lower scrutiny than financial services (B2B API payments, not consumer money movement)<br/><br/>**Commercial:** Faster sales cycles, technical buyers, clear ROI | **#3** |
+| **Payment Service Providers (PSPs)** | **Problem:** High settlement costs, 2-5 day settlement times, FX volatility, liquidity fragmentation across corridors<br><br>**Why Stablecoins:** Instant settlement, predictable fees, transparent FX, 24/7 availability. Tempo's gas sponsorship + dedicated lanes eliminate user-facing blockchain friction while maintaining compliance infrastructure PSPs require | **Market Size:** PSP market revenue $87.16B (2025) → $140.91B (2034) at 5.48% CAGR<sup>1</sup><br>Cross-border payment flows ~$190T annually with B2B representing 77-85% of volume<sup>2</sup><br><br>**Accessibility:** HIGH - Tempo has existing partnerships (Visa, Mastercard, Klarna, Revolut, Payoneer in ecosystem). Technical sophistication enables fast integration. Single integration = millions of end users | **Technical:** Must integrate with existing payment stack, require production-grade uptime (99.99%+), need deterministic gas costs<br><br>**Regulatory:** High scrutiny, require shared compliance infrastructure, regional complexities<br><br>**Commercial:** Require enterprise SLAs, demand cost certainty, long procurement but sticky once deployed<br><br> | **#1** |
+| **Regional Neobanks & Digital Banks (Emerging Markets)** | **Problem:** Correspondent banking de-risking, FX volatility on local currency pairs, high account costs, limited access to USD liquidity<br><br>**Why Stablecoins:** Direct USD access without correspondent relationships, treasury efficiency through on-chain liquidity, instant cross-border settlement for customers| **Market Size:** Asia-Pacific payments market $13.69T (2024)<sup>3</sup>, cross-border segment growing at 7.24% CAGR<sup>4</sup><br>Global developing country remittances $685B annually<sup>5</sup><br>Neobanks: Nubank 118M+ customers<sup>6</sup>, Revolut 52M+<sup>7</sup><br><br>**Accessibility:** MEDIUM - Tempo has Nubank, Revolut in ecosystem. Strong need but conservative procurement | **Technical:** Integration with core banking systems, must meet bank-grade security/audit requirements, need local rail connectivity<br><br>**Regulatory:** HIGHEST scrutiny - banks face strictest oversight, require clear regulatory standing in each jurisdiction, need central bank approval in some markets<br><br>**Commercial:** Strategic long-term relationships but long sales cycles. High internal governance hurdles<br><br>| **#2** |
+| **AI & Developer Infrastructure Companies** | **Problem:** Need programmable, API-triggered payments at massive scale for usage-based billing. Current payment rails too expensive for micropayments ($0.001-$10 transactions). Settlement delays create cash flow issues. Manual payment orchestration doesn't scale with API call volumes<br><br>**Why Stablecoins:** Programmable money for automated payments triggered by code. Sub-cent transaction capability. Instant settlement enables real-time billing. Smart contract automation reduces payment operations overhead | **Market Size:** AI API market $44B (2025) → $179B (2030) at 32% CAGR<sup>8</sup><br>SaaS market $316B (2025)<sup>9</sup>. Developer infrastructure growing 16.4% CAGR<sup>10</sup><br><br>**Accessibility:** HIGH - Tempo has Anthropic, OpenAI as design partners (validation of use case) | **Technical:** Must integrate with existing billing systems, metering infrastructure, and developer APIs. Need sub-second finality for real-time use cases <br><br>**Regulatory:** Lower scrutiny than financial services (B2B API payments, not consumer money movement)<br><br>**Commercial:** Faster sales cycles, technical buyers, clear ROI<br><br> | **#3** |
 
 ---
 
@@ -46,7 +46,7 @@ const partAContent = `## Segment Analysis & Ranking
 **Strategic Alignment:**
 - Tempo's gas sponsorship eliminates the concern of passing gas costs to end users
 - Protocol-level compliance and privacy infrastructure matches PSP regulatory requirements
-- Dedicated payment lanes address throughput needs and queuing concerns
+- Dedicated payment lanes address throughput needs and queuing concerns 
 
 ### Why Emerging Market Neobanks Are #2
 
@@ -68,11 +68,26 @@ const partAContent = `## Segment Analysis & Ranking
 **Using the Technical Advantage of Stablecoins:**
 - Credit cards uneconomical <$1. Stablecoins can handle $0.001
 - Smart contracts automate payment logic
-- Real-time settlement and low overhead de-risks pay-as-you-go and code-triggered payments
+- Enable pay-as-you-go and code-triggered payments
 
 **Current Barriers:**
 - Agentic commerce transaction volume remains speculative vs. proven use cases
-- Existing pricing models (tiered/bundled credits) don't require micropayment rails yet`
+- Many existing pricing models don't require micropayment rails yet
+
+---
+
+## Sources
+
+1. [Payment Service Provider Market - Market Research Future (MRFR)](https://www.openpr.com/news/4133226/payment-service-provider-market-projected-to-hit-usd-140-91)
+2. [Global Cross-Border Payments: A $1 Quadrillion Evolving Market? - IMF Working Paper 2025/120](https://www.imf.org/en/publications/wp/issues/2025/06/13/global-cross-border-payments-a-1-quadrillion-evolving-market-567604)
+3. [Asia-Pacific Payments Market - Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/asia-pacific-payments-market)
+4. [Cross Border Payments Market - Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/cross-border-payments-market)
+5. [World Bank Migration and Development Blog - 2024 Remittance Flows](https://blogs.worldbank.org/en/peoplemove/in-2024--remittance-flows-to-low--and-middle-income-countries-ar)
+6. [Nu Holdings Ltd. Q1 2025 Financial Results](https://www.businesswire.com/news/home/20250513584596/en/Nu-Holdings-Ltd.-Reports-First-Quarter-2025-Financial-Results)
+7. [Revolut 2024 Annual Report](https://assets.revolut.com/pdf/annualreport2024.pdf)
+8. [AI API Market - MarketsandMarkets](https://www.marketsandmarkets.com/Market-Reports/ai-api-market-54185287.html)
+9. [Software as a Service (SaaS) Market - Fortune Business Insights](https://www.fortunebusinessinsights.com/software-as-a-service-saas-market-102222)
+10. [Software Development Tools Market - Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/software-development-tools-market)`
 
 const partBContent = `## Segment #1: Payment Service Providers
 

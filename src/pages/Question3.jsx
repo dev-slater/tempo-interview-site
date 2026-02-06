@@ -19,10 +19,9 @@ Tempo's ecosystem partners, including wallets like MetaMask/Phantom, orchestrati
 
 ### What Drives Recommendation
 Partners recommend chains when the following line up:
-1. **Integration ease** Low maintenance, reliable, well-documented
-2. **Partner economics** Increases revenue or reduces costs for the partner (Or both)
-3. **Competitive advantage** Helps partners differentiate in their market
-4. **Conviction** Clear, defensible positioning they can explain to customers
+1. **Integration ease**: Low maintenance, reliable, well-documented
+2. **Partner economics**: Increases revenue or reduces costs for the partner (Or both)
+3. **Competitive advantage**: Helps partners differentiate in their market
 
 For payments, partners need payments-specific reasons to recommend.
 
@@ -46,11 +45,11 @@ Tempo is the first blockchain **designed for payments from inception**, with dir
 - Built from payments expertise, not crypto-native speculation
 
 **3. End-to-End Economic Advantage**
-- When both payer and payee use Tempo: fewer bridges, lower fees, faster settlement
+- When both payer and payee use Tempo, there are fewer bridges, lower fees, faster settlement
 - Benefits accrue to both sides of transaction
 - Partners earn more when volume stays in their ecosystem
 
-**Strategic Context:** This partner recommendation strategy complements direct enterprise sales to PSPs. When critical infrastructure partners (RPC providers like Alchemy, compliance tools like Chainalysis, stablecoin platforms like Bridge) support and recommend Tempo, they reduce integration friction for PSPs. Simultaneously, consumer-facing partners (wallets, on-ramps) adopting Tempo creates transaction volume and liquidity that validates Tempo's production readiness for enterprise workloads.
+**Strategic Context to Q1/Q2:** This partner recommendation strategy complements direct enterprise sales to PSPs. When infrastructure partners, for exampple RPC providers like Alchemy, compliance tools like Chainalysis, and stablecoin platforms like Bridge, support and recommend Tempo, they reduce integration friction for PSPs. Simultaneously, consumer-facing partners (wallets, on-ramps) adopting Tempo creates transaction volume and liquidity that validates Tempo's production readiness for enterprise workloads.
 
 ---
 
@@ -65,7 +64,7 @@ Tempo is the first blockchain **designed for payments from inception**, with dir
 ### For Stablecoin Infrastructure (Bridge, Brale)
 **Problem**: Customers need reliable infrastructure for stablecoin issuance and liquidity
 - **Tempo Value**: Payment-optimized chain purpose-built for stablecoin transactions
-- **Partner Benefit**: Stablecoins issued through their platforms gain Tempo's payment features (sub-second finality, dedicated lanes, payment metadata)
+- **Partner Benefit**: Stablecoins issued through their platforms gain Tempo's payment features with sub-second finality, dedicated lanes, and payment metadata
 - **Differentiation**: "Our stablecoins run best on Tempo, the only chain built specifically for payments"
 
 ### For On/Off-Ramps (Moonpay, Ramp, Transak)
@@ -76,7 +75,7 @@ Tempo is the first blockchain **designed for payments from inception**, with dir
 
 ### For PSPs & Embedded Finance (Stripe, Revolut, Mercury)
 **Problem**: Customers want stablecoin payouts but existing chains are expensive and unreliable
-- **Tempo Value**: Direct integration with payment-specific features (memos, reconciliation, privacy)
+- **Tempo Value**: Direct integration with payment-specific features including memos, reconciliation, and privacy
 - **Partner Benefit**: Unlock new customer segments that are unfamiliar with stablecoin payouts
 - **Differentiation**: "We use Tempo so you get payment-grade reliability and a fraction of the cost compared to existing chains"
 
@@ -94,8 +93,8 @@ We will activate partners in three waves over 6 months, starting with high-impac
 - 1 infrastructure enabler: Alchemy (critical for all partners' technical success)
 
 **Tier 2 (Month 2-3 – Additional Partners)**
-- On/off-ramps: Moonpay, Ramp, Transak
-- Stablecoin issuance: Brale, Agora
+- On/off-ramps
+- Stablecoin issuance platforms
 
 **Tier 3 (Month 4-6 – Scale to Full Ecosystem)**
 - Expand to remaining 60+ partners across fraud/compliance, RPC, interoperability, analytics, and specialized tooling
@@ -121,19 +120,21 @@ We will activate partners in three waves over 6 months, starting with high-impac
 - "Why Tempo" one-pager
 - Competitive positioning vs. 5 major chains
 - Partner revenue/cost model showing Tempo advantage
-- Customer success case studies (when available)
+- Customer success case studies as soon as first pilots complete (Critical)
+- Campaigns on LinkedIn and Youtube to amplify partner success stories
 
 **2. Technical Enablement Package (Week 3-4)**
 - Integration guides for each partner type
-- Reference architectures (3 common flows)
+- Reference architectures tailored to specific partner use cases
 - API documentation with payment-specific examples
 - "Tempo vs. Alternatives" technical comparison
+- Youtube walkthrough videos for common integration patterns
 
-**3. Sales Enablement (Week 5-6)**
-- Partner sales training (2 x 90-min sessions)
+**3. Indirect Sales Enablement (Week 5-6)**
+- Partner advocacy training
 - "When to recommend Tempo" decision tree
-- Objection handling playbook
-- Co-branded customer-facing materials
+- Devils advocate Q&A handling playbook
+- Co-branded customer-facing materials where appropriate
 
 **4. Ongoing Support**
 - Dedicated Slack channel per partner for instant feedback loop

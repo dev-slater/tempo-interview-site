@@ -78,7 +78,7 @@ const slides = [
 - Set up reconciliation and treasury workflows
 
 **Phase 3: Pilot (Weeks 5-12)**
-- Pilot with 100-500 merchants in target corridor
+- Pilot with 50-100 merchants in target corridor
 - Run parallel to traditional payouts to build confidence
 - Measure: cost savings, settlement speed, merchant satisfaction, support volume
 
@@ -89,7 +89,7 @@ const slides = [
 
 ### Risk Mitigation Built In
 - Dual-rail approach, where traditional payouts remain available
-- Gradual rollou from single corridor → multi-corridor
+- Gradual rollout from single corridor → multi-corridor
 - Clear success metrics at each gate
 - Fallback plan to pause/reverse if adoption does not hit targets`,
   },
