@@ -191,6 +191,34 @@
   @apply my-8 border-tempo-gray-200 dark:border-tempo-gray-800;
 }
 
+.markdown-content .table-wrapper {
+  @apply overflow-x-auto my-6 -mx-6 px-6;
+}
+
+.markdown-content table {
+  @apply w-full text-sm border-collapse min-w-[800px];
+}
+
+.markdown-content thead {
+  @apply bg-tempo-gray-100 dark:bg-tempo-gray-800;
+}
+
+.markdown-content th {
+  @apply px-4 py-3 text-left font-semibold text-tempo-gray-900 dark:text-white border border-tempo-gray-200 dark:border-tempo-gray-700;
+}
+
+.markdown-content td {
+  @apply px-4 py-3 border border-tempo-gray-200 dark:border-tempo-gray-700 align-top;
+}
+
+.markdown-content tbody tr:nth-child(even) {
+  @apply bg-tempo-gray-100/50 dark:bg-tempo-gray-800/50;
+}
+
+.markdown-content tbody tr:hover {
+  @apply bg-tempo-gray-100 dark:bg-tempo-gray-800;
+}
+
 /* Slide content styles */
 .slide-content {
   @apply text-tempo-gray-700 dark:text-tempo-gray-300;

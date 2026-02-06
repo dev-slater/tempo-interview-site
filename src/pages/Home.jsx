@@ -79,20 +79,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-
-      {/* Info Section */}
-      <section className="text-center">
-        <div className="card inline-block max-w-xl">
-          <div className="flex items-center justify-center gap-3 text-tempo-gray-600 dark:text-tempo-gray-400">
-            <svg className="w-5 h-5 text-tempo-gray-500 dark:text-tempo-gray-400" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z" />
-            </svg>
-            <span className="text-sm">
-              Please navigate using the cards above or the navigation menu to view my answers.
-            </span>
-          </div>
-        </div>
-      </section>
     </div>
   )
 }

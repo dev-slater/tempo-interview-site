@@ -28,9 +28,6 @@ export default function Header({ onLogout }) {
               <div className="w-8 h-8 rounded-lg bg-tempo-black dark:bg-white flex items-center justify-center">
                 <span className="text-white dark:text-tempo-black font-bold text-lg">T</span>
               </div>
-              <span className="font-semibold text-lg text-tempo-gray-900 dark:text-white">
-                Tempo Interview
-              </span>
             </Link>
           </div>
 

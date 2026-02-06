@@ -9,9 +9,6 @@ export default function Footer() {
             <div className="w-6 h-6 rounded-md bg-tempo-black dark:bg-white flex items-center justify-center">
               <span className="text-white dark:text-tempo-black font-bold text-sm">T</span>
             </div>
-            <span className="text-sm text-tempo-gray-500 dark:text-tempo-gray-400">
-              Tempo Interview Assignment
-            </span>
           </div>
           <p className="text-sm text-tempo-gray-400 dark:text-tempo-gray-500">
             {currentYear} &middot; Built for Tempo take-home assessment
