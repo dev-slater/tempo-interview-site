@@ -2,7 +2,7 @@ import bcrypt from 'bcryptjs'
 
 // The password is set via environment variable
 // For development, you can set it in .env file as VITE_SITE_PASSWORD
-const SITE_PASSWORD = import.meta.env.VITE_SITE_PASSWORD || 'itopensattheclose'
+const SITE_PASSWORD = import.meta.env.VITE_SITE_PASSWORD
 
 // Pre-hash the password for comparison
 // In a real production app, you'd store the hash and compare against it
