@@ -1,13 +1,7 @@
 import bcrypt from 'bcryptjs'
 
-// The password is set via environment variable
-// For development, you can set it in .env file as VITE_SITE_PASSWORD
-const SITE_PASSWORD = import.meta.env.VITE_SITE_PASSWORD
-
-// Pre-hash the password for comparison
-// In a real production app, you'd store the hash and compare against it
-// For this client-side demo, we hash on-the-fly
-const SALT_ROUNDS = 10
+// Bcrypt hash stored as base64 in .env to avoid Vite's dotenv-expand treating $ as variable refs
+const PASSWORD_HASH = atob(import.meta.env.VITE_PASSWORD_HASH || '')
 
 // Storage key for authentication state
 const AUTH_STORAGE_KEY = 'tempo_auth_verified'
@@ -22,9 +16,8 @@ const SESSION_DURATION = 24 * 60 * 60 * 1000
  * @returns {Promise<boolean>} - True if password matches
  */
 export async function verifyPassword(enteredPassword) {
-  // Simple comparison for this demo site
-  // In production, you'd compare hashed values
-  return enteredPassword === SITE_PASSWORD
+  if (!PASSWORD_HASH) return false
+  return bcrypt.compare(enteredPassword, PASSWORD_HASH)
 }
 
 /**
