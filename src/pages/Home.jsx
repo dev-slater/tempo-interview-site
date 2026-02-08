@@ -36,7 +36,6 @@ export default function Home() {
           Welcome to My Tempo Interview Assignment
         </h1>
         <p className="text-lg sm:text-xl text-tempo-gray-600 dark:text-tempo-gray-400 max-w-2xl mx-auto text-balance">
-          This site contains my responses to the Tempo take-home assignment.
           Navigate using the cards below or the menu to view my answers.
         </p>
       </section>
