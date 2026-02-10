@@ -17,9 +17,9 @@ const partAContent = `## Segment Analysis & Ranking
 
 ## Summary: Segment Ranking
 
-1. **Payment Service Providers** - Fastest path to sustained volume, strongest network effects, highest strategic signaling value
-2. **Regional Neobanks (Emerging Markets)** - Strategically important long-term, but gated by regulatory clarity
-3. **AI & Developer Infrastructure Companies** - Unique use cases with programmable micropayments, validated by design partners Anthropic, OpenAI, and fast-growing market (30%+ CAGR)
+1. **Payment Service Providers:** Fastest path to sustained volume, strongest network effects, highest strategic signaling value
+2. **Regional Neobanks (Emerging Markets):** trategically important long-term, but gated by regulatory clarity
+3. **AI & Developer Infrastructure Companies:** Unique use cases with programmable micropayments, validated by design partners Anthropic, OpenAI, and fast-growing market (30%+ CAGR)
 
 | **Segment** | **Need & Why** | **Size & Accessibility** | **Key Considerations** | **Rank** |
 |-------------|----------------|--------------------------|------------------------|----------|
@@ -97,7 +97,7 @@ const partBContent = `## Segment #1: Payment Service Providers
 
 **2. Currencycloud:** Leverages Visa, Institutional Familiarity
 
-**3. Thunes :** Slowest Mover, Significant Opportunity
+**3. Thunes:** Slowest Mover, Significant Opportunity
 
 ---
 
